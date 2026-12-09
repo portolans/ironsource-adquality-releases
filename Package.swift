@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "IronSourceAdQualitySDK",
-            url: "https://github.com/portolans/ironsource-adquality-releases/releases/download/9.12.1/IronSourceAdQualitySDK.xcframework.zip",
-            checksum: "a77887eaceb11cf3789ad68a195a3f3adf4148f7b3f1320007266f2cbb53a1c7",
+            url: "https://github.com/portolans/ironsource-adquality-releases/releases/download/9.13.0/IronSourceAdQualitySDK.xcframework.zip",
+            checksum: "be267a20cf041d8dc8353fb8679fc94cbb033fa980d377b1eab021fc9b955664",
         ),
     ],
 )
